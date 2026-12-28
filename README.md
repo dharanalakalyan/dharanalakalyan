@@ -1,74 +1,133 @@
-<div align="center">
-  <img height="150" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_OIUet1dRnEI3NPUYZXhOqmhh7d4_jM2J5Q&usqp=CAU"  />
-  
-</div>
+# Hi 👋, I'm Kalyan Dharanala
 
-###
+<h3 align="center">UI Developer | React Developer | UI/UX Enthusiast</h3>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/kalyan-dharanala-71bb0228a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/kalyan_dharanala__?igsh=MTFyeXU0NzkwZWRnYg%3D%3D&utm_source=qr" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="mailto:kalyankanna1122@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
- 
+  <img height="150" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_OIUet1dRnEI3NPUYZXhOqmhh7d4_jM2J5Q&usqp=CAU" />
 </div>
-
-###
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=dharanalakalyan.dharanalakalyan&"  />
+  <a href="https://www.linkedin.com/in/kalyan-dharanala-71bb0228a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="25" />
+  </a>
+  <a href="https://www.instagram.com/kalyan_dharanala__/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="25" />
+  </a>
+  <a href="mailto:kalyankanna1122@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25" />
+  </a>
+  <a href="https://github.com/dharanalakalyan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="25" />
+  </a>
 </div>
 
-###
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=dharanalakalyan.dharanalakalyan" />
+</div>
 
-<h1 align="center">Hi every one i'm Kalyan Dharanala👋</h1>
+---
 
-###
+## 👨‍💻 About Me
 
-<h3 align="left">About Me</h3>
+- 💼 Currently working as a **UI Developer**.
+- ⚛️ Working with React.js to build responsive and interactive web applications.
+- 🎨 Interested in UI/UX design and creating user-friendly interfaces.
+- 🌱 Currently improving my skills in **JavaScript, TypeScript, React.js and AI technologies**.
+- 🔭 Building personal projects and exploring modern web technologies.
+- 🎓 Computer Science Engineering graduate in Artificial Intelligence and Data Science.
+- 💬 Ask me about React, JavaScript, UI Development and UI/UX Design.
+- ⚡ Passionate about learning new technologies and building creative solutions.
 
-###
+## 🌐 Portfolio
 
-<p align="left">- 📚 I'm currently Working as a UI Developer  ...</br>💬 Ask me about anything, I am happy to help.<br>- ⚡ My branch is  CSE+(Artificial intilligence and Data Science)</p>
-
-###
-<h3 align = "left"> Click here for my portfolio </h3>
 <div align="center">
   <a href="https://kalyandharanalaportfolio.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-1C4199?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
-
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" height="40" alt="Microsoft_Excel logo"  />
-  </div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dharanalakalyan&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
-###
+---
+
+## 🛠️ Languages and Technologies
+
+### 💻 Frontend Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,materialui" />
+</div>
+
+### ⚛️ React Ecosystem
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=redux,vite" />
+</div>
+
+- React Hooks
+- React Router
+- Redux
+- Axios
+- REST API Integration
+- Responsive Web Design
+- Reusable Components
+
+### 📊 Data Visualization & UI Components
+
+- AG Grid
+- FusionCharts
+- Material UI (MUI)
+- Custom Data Tables
+- Data Visualization
+
+### 🔧 Tools & Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,python,figma" />
+</div>
+
+- Git & GitHub
+- Visual Studio Code
+- Vite
+- WebSockets
+- Single-SPA
+- Microsoft Excel
+
+### 🎨 UI/UX Design
+
+- Figma
+- Wireframing
+- Prototyping
+- User Interface Design
+- User Experience Design
+- Responsive Design
+
+---
+
+## 🚀 Projects
+
+### 🟢 My Little Progress
+A personal productivity and money-saving tracker featuring daily tasks, goals and a 365-day savings challenge.
+
+### 🟣 Peel & Pop
+A sticker and creative merchandise e-commerce project built using React and Tailwind CSS.
+
+### 🎨 UI/UX Design Projects
+Explore my UI/UX case studies, including Cook Easy, Design Haven and Tech Trove.
+
+---
+
+## 🔥 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dharanalakalyan&show_icons=true&theme=dark&hide_border=false" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharanalakalyan&layout=compact&theme=dark&hide_border=false" height="180" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=dharanalakalyan&theme=dark&hide_border=false&border_radius=5" height="220" />
+</div>
+
+---
+
+<div align="center">
+  <h3>💡 "Learning, Building, Improving — One Line of Code at a Time."</h3>
+</div>
